@@ -1,0 +1,12 @@
+{
+  "name": "npm-override-check",
+  "version": "0.1.0",
+  "description": "Check that your npm overrides really replaced the vulnerable code, and tell you when you can remove them.",
+  "type": "module",
+  "bin": { "npm-override-check": "override-check.mjs" },
+  "files": ["override-check.mjs"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "repository": "github:chaboss-work/npm-override-check"
+}
